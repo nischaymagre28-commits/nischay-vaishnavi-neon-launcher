@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#FF000000</color>
+    <color name="neon_blue">#FF3B5BFF</color>
+    <color name="neon_violet">#FF8A3CFF</color>
+    <color name="neon_crimson">#FFFF2D55</color>
+</resources>
