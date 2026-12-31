@@ -3,8 +3,8 @@
 An animated, lightweight, ultra-smooth custom Android Home Launcher featuring glowing blue neon circular icons, custom animated stickers, an animated **"Nischay & Vaishnavi"** heart emblem, **Liquid Glass Transparent UI** toggle, multiple neon themes & icon styles, and universal 32-bit & 64-bit support.
 
 ## Download APK
-Download the ready-to-install signed release APK (`v1.0.0`, ~775 KB) from the **Releases** tab of this repository:
-- [`Nischay_Vaishnavi_Neon_Launcher.apk`](https://github.com/nischaymagre28-commits/nischay-vaishnavi-neon-launcher/releases/latest)
+Download the ready-to-install signed release APK (`v1.0.0`, ~775 KB) directly here:
+- [Download `Nischay_Vaishnavi_Neon_Launcher.apk`](https://github.com/nischaymagre28-commits/nischay-vaishnavi-neon-launcher/raw/main/releases/Nischay_Vaishnavi_Neon_Launcher.apk)
 
 ## Features
 - **Custom Animated Entrance & Stickers**
