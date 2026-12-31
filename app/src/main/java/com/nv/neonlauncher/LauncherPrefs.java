@@ -41,7 +41,7 @@ public class LauncherPrefs {
     }
 
     public int getIconStyle() {
-        return prefs.getInt(KEY_ICON_STYLE, ICON_STYLE_OBSIDIAN_MONO);
+        return prefs.getInt(KEY_ICON_STYLE, ICON_STYLE_ORIGINAL_GLOSS);
     }
 
     public void setIconStyle(int style) {

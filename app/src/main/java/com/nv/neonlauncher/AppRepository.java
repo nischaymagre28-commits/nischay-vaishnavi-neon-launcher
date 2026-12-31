@@ -222,10 +222,17 @@ public class AppRepository {
 
             if (iconStyle == LauncherPrefs.ICON_STYLE_ORIGINAL_GLOSS) {
                 Path clip = new Path();
-                clip.addCircle(sizePx / 2f, sizePx / 2f, sizePx * 0.44f, Path.Direction.CW);
+                clip.addCircle(sizePx / 2f, sizePx / 2f, sizePx * 0.45f, Path.Direction.CW);
+                c.save();
                 c.clipPath(clip);
-                drawable.setBounds(0, 0, sizePx, sizePx);
-                drawable.draw(c);
+                Bitmap raw = drawableToBitmapFull(drawable, sizePx);
+                ColorMatrix sat = new ColorMatrix();
+                sat.setSaturation(1.22f);
+                Paint vibrantPaint = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG);
+                vibrantPaint.setColorFilter(new ColorMatrixColorFilter(sat));
+                c.drawBitmap(raw, new Rect(0, 0, sizePx, sizePx), new Rect(0, 0, sizePx, sizePx), vibrantPaint);
+                raw.recycle();
+                c.restore();
             } else if (iconStyle == LauncherPrefs.ICON_STYLE_NEON_OUTLINE) {
                 Bitmap raw = drawableToBitmap(drawable, sizePx);
                 Bitmap mono = convertToCleanGlyph(raw, theme.primaryGlow);
@@ -260,6 +267,14 @@ public class AppRepository {
         Canvas c = new Canvas(b);
         int pad = (int) (size * 0.10f);
         d.setBounds(pad, pad, size - pad, size - pad);
+        d.draw(c);
+        return b;
+    }
+
+    private Bitmap drawableToBitmapFull(Drawable d, int size) {
+        Bitmap b = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
+        Canvas c = new Canvas(b);
+        d.setBounds(0, 0, size, size);
         d.draw(c);
         return b;
     }

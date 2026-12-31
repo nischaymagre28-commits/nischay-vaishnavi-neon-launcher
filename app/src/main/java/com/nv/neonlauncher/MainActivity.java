@@ -722,9 +722,9 @@ public class MainActivity extends Activity {
         // 5. Icon Style Selector
         box.addView(makeSectionLabel("Icon Look"));
         String[] styles = new String[]{
-            "Obsidian Mono (Photo Match)",
+            "Obsidian Mono",
             "Neon Glowing Outline",
-            "Original Color Gloss",
+            "Vibrant Colorful Gloss (Default)",
             "Liquid Crystal Orbs"
         };
         for (int i = 0; i < styles.length; i++) {
